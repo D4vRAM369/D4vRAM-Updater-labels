@@ -76,5 +76,11 @@
     "name": "NowPlayingExporterPy",
     "packageName": "com.d4vram.nowplayingexporterpy",
     "sha256": "7699655A826B42A5BDB205AD6C217EA4510A67BBD3D428B67806F4664524368D"
+  },
+  {
+    "repo": "D4vRAM-Updater",
+    "name": "D4vRAM-Updater",
+    "packageName": "io.github.d4vram369.updateit",
+    "sha256": "F55B2D0F229FD92EBF7AA88F09781A4C1354A86BA58721F29119E30F9CA66945"
   }
 ]
