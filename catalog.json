@@ -1,0 +1,80 @@
+[
+  {
+    "repo": "FeedVault",
+    "name": "FeedVault",
+    "packageName": "io.github.d4vram369.feedvault",
+    "sha256": "F4A2E5AED4E1A14740262273437111102B1FAFEE257343BAA2AD863A6DF2B5D2"
+  },
+  {
+    "repo": "PillMate",
+    "name": "PillMate",
+    "packageName": "com.d4vram.pillmate",
+    "sha256": "95B43BBE32204FA1FCBDF39955C98FA0E378519D739061F28600BF1714C567DA"
+  },
+  {
+    "repo": "AhorrApp",
+    "name": "AhorrApp",
+    "packageName": "com.d4vram.ahorrapp",
+    "sha256": "351ED6C554EDD9C5A060E4067FC61D6D2F78D648B9C4BD1ACC9389C492C87812"
+  },
+  {
+    "repo": "ThreadsVault",
+    "name": "ThreadsVault",
+    "packageName": "com.d4vram.threadsvault",
+    "sha256": "389A6CEF2FBB4B4A9417144A3B374C96446D829CF2BEE0452F898DEDF5332F8F"
+  },
+  {
+    "repo": "TapTranslate",
+    "name": "TapTranslate",
+    "packageName": "com.d4vram.taptranslate",
+    "sha256": "E489FFC81A4A575193548F1909748946ACFCE1DA34BA299047A34EC625D81827"
+  },
+  {
+    "repo": "PsychoLogger",
+    "name": "PsychoLogger",
+    "packageName": "com.d4vram.psychologger",
+    "sha256": "46FD8C6BDDE0E6AFEBD0DCC0345E743444EFE726780AC125127188EF638B216F"
+  },
+  {
+    "repo": "AllowancePrivacy",
+    "name": "Allowance Privacy",
+    "packageName": "dev.d4vram.allowanceenhanced",
+    "sha256": "DFD483E0146130C13ABD9385DDFB7A746EB16ED77765BDE4003F827190AEF858"
+  },
+  {
+    "repo": "Fumitracking",
+    "name": "Fumitracking",
+    "packageName": "com.d4vram.fumitracking",
+    "sha256": "FC6B06BEBDC8AC7B63C02FDF15DDA9E2058C5FDCDCD6FA8BE9A648205691D89D"
+  },
+  {
+    "repo": "Bloqueo400",
+    "name": "Bloqueo400",
+    "packageName": "io.github.d4vram369.bloqueo400",
+    "sha256": "9B58C53644B6DDD6A0B5AAA7272198267DA0C8856E65FED9F298547C88668F02"
+  },
+  {
+    "repo": "WhatsMicFix-LSPosed",
+    "name": "WhatsMicFix",
+    "packageName": "com.d4vram.whatsmicfix",
+    "sha256": "BBC7B418FD6448E49587E3BC995BCB3AC3EDA6F31B06B1E6FF91493393DB2AB8"
+  },
+  {
+    "repo": "sendwithmirlo-for-x-twitter",
+    "name": "Send With Mirlo",
+    "packageName": "io.github.d4vram369.sendwithmirlo",
+    "sha256": "0A3AA0BC0DA7C9A2E76A6C0EDF8B2BE7288CBA5020708C8B1BBAFDC1A3C8C637"
+  },
+  {
+    "repo": "Sinapsis",
+    "name": "Sinapsis",
+    "packageName": "io.github.d4vram369.sinapsis",
+    "sha256": "9A7CD0C2A26FF1B0C6804156F2676B5EE86FEF3BE77646A4988F6E9B5485C6F8"
+  },
+  {
+    "repo": "NowPlayingExporterPy",
+    "name": "NowPlayingExporterPy",
+    "packageName": "com.d4vram.nowplayingexporterpy",
+    "sha256": "7699655A826B42A5BDB205AD6C217EA4510A67BBD3D428B67806F4664524368D"
+  }
+]

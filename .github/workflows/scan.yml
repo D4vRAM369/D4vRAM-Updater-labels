@@ -1,0 +1,27 @@
+name: Buscar apps nuevas
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scan.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Guardar las apps nuevas
+        run: |
+          git add catalog.json icons
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Añadir apps nuevas al catálogo'
+          git pull --rebase
+          git push
+      - name: Avisar si algún repositorio falló
+        run: test ! -e .failed
