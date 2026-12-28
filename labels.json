@@ -30,5 +30,10 @@
   "Bloqueo400": [
     "Activa",
     "Solo correcciones"
+  ],
+  "WhatsMicFix-LSPosed": [
+    "Activa",
+    "Vieja",
+    "Mantenimiento inactivo"
   ]
 }
