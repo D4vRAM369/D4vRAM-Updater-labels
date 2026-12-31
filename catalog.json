@@ -82,5 +82,11 @@
     "name": "D4vRAM-Updater",
     "packageName": "io.github.d4vram369.updateit",
     "sha256": "F55B2D0F229FD92EBF7AA88F09781A4C1354A86BA58721F29119E30F9CA66945"
+  },
+  {
+    "repo": "Museful",
+    "name": "Museful",
+    "packageName": "io.github.d4vram369.museful",
+    "sha256": "C6863C829B122D841F538C6479E939C7D76C3809F0EE558FD3E73E393C846E75"
   }
 ]
